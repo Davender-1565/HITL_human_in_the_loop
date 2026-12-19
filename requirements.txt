@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-nvidia-ai-endpoints
+dotenv
+aiosqlite
+ipykernel
